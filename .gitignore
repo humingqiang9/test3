@@ -1,28 +1,10 @@
-# Xcode
-*.xcworkspace
-*.xcodeproj
-*.xcuserdata
-*.xcassets
-*.car
-*.ipa
-*.dSYM
-*.plist
-*.mobileprovision
+#Compiled and build artifacts
+*.pyc
+pycache/
+dist/
 
-# Swift
-.build/
-.swiftpm/
-.swift-version
+#Environment
+.env.local
 
-# Editors
+#Editors
 .vscode/
-.idea/
-
-# System
-.DS_Store
-Thumbs.db
-
-# Logs and temp files
-*.log
-*.tmp
-*.swp
