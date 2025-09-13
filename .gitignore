@@ -1,21 +1,27 @@
-# Xcode
-*.xcworkspace
-*.xcodeproj/xcuserdata
-*.xcodeproj/project.xcworkspace
-*.swiftmodule
-*.swiftdoc
-*.dSYM
+# Compiled and build artifacts
+*.o
+*.obj
+dist/
+build/
 
-# Editors
-.vscode/
-.idea/
-*.swp
-*.swo
-
-# System
-.DS_Store
-Thumbs.db
+# Dependencies
+.venv/
+venv/
+node_modules/
 
 # Logs and temp files
 *.log
 *.tmp
+*.swp
+
+# Environment
+.env
+.env.local
+.env.*
+
+# Editors
+.vscode/
+.idea/
+
+# Original rules preserved
+*.log
