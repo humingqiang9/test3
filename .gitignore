@@ -1,20 +1,39 @@
-# Server config files
-server_config_*.json
+# Compiled and build artifacts
+*.o
+*.obj
+*.exe
+*.dll
+*.so
+*.a
+*.out
+*.pyc
+__pycache__/
+dist/
+build/
+*.class
+
+# Dependencies
+node_modules/
+venv/
+.venv/
+.gradle/
+target/
+.mypy_cache/
+.pytest_cache/
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+*.swo
 
 # Environment
 .env
 .env.local
 .env.*
 
-# Logs and temp files
-*.log
-*.tmp
-*.swp
-
-# Editors
+# Editors and IDEs
 .vscode/
 .idea/
-
-# System files
 .DS_Store
 Thumbs.db
