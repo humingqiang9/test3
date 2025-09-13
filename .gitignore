@@ -1,14 +1,12 @@
 # Compiled and build artifacts
-*.go
 *.pyc
 __pycache__/
 dist/
 build/
 
 # Dependencies
+vendor/
 node_modules/
-.venv/
-venv/
 
 # Logs and temp files
 *.log
@@ -23,3 +21,9 @@ venv/
 # Editors
 .vscode/
 .idea/
+*.sublime-project
+*.sublime-workspace
+
+# System files
+.DS_Store
+Thumbs.db
