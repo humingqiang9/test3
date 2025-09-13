@@ -1,27 +1,13 @@
-# Dart project
-*.dart_tool/
-.packages
-.pub-cache/
-.pub/
-build/
-flutter_*.png
-flutter_*.pdf
-
 # Compiled and build artifacts
-*.exe
-*.dll
-*.so
-*.a
-*.out
-*.class
+*.pyc
+pycache/
+dist/
+build/
 
 # Dependencies
-pubspec.lock
-
-# Logs and temp files
-*.log
-*.tmp
-*.swp
+.venv/
+venv/
+node_modules/
 
 # Environment
 .env
@@ -31,4 +17,12 @@ pubspec.lock
 # Editors
 .vscode/
 .idea/
-*.swo
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# System files
+.DS_Store
+Thumbs.db
