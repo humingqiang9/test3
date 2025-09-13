@@ -1,18 +1,41 @@
 # Compiled and build artifacts
-*.pyc
-pycache/
-dist/
-build/
+*.class
+*.jar
+*.war
+*.ear
+*.so
+*.dll
+*.exe
+*.out
+*.obj
+*.o
+
+# Java-specific
+*.class
+*.jar
+*.war
+*.ear
+hs_err_pid*
+replay_pid*
 
 # Dependencies
+target/
+.gradle/
 node_modules/
-.venv/
 venv/
+.venv/
+__pycache__/
+*.pyc
+.mypy_cache/
+.pytest_cache/
+dist/
+build/
 
 # Logs and temp files
 *.log
 *.tmp
 *.swp
+*.swo
 
 # Environment
 .env
@@ -22,6 +45,10 @@ venv/
 # Editors
 .vscode/
 .idea/
+*.iml
+*.iws
+*.ipr
 
-# Original rules preserved
-*.log
+# System
+.DS_Store
+Thumbs.db
