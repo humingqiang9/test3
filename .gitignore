@@ -1,12 +1,10 @@
 # Compiled and build artifacts
 *.pyc
-__pycache__/
-dist/
-build/
+analysis_8767.r
 
 # Dependencies
-vendor/
-node_modules/
+.Rproj.user/
+renv/
 
 # Logs and temp files
 *.log
@@ -21,12 +19,7 @@ node_modules/
 # Editors
 .vscode/
 .idea/
-*.swo
-*.swp
-
-# System
-.DS_Store
-Thumbs.db
-
-# Original rules preserved
-*.log
+*.Rproj
+.Rhistory
+.RData
+.Ruserdata
