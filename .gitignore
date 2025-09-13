@@ -1,10 +1,20 @@
-#Compiled and build artifacts
-*.pyc
-pycache/
-dist/
+# Server config files
+server_config_*.json
 
-#Environment
+# Environment
+.env
 .env.local
+.env.*
 
-#Editors
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Editors
 .vscode/
+.idea/
+
+# System files
+.DS_Store
+Thumbs.db
