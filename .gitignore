@@ -1,19 +1,35 @@
 # Compiled and build artifacts
+*.class
+*.jar
+*.war
+*.ear
+*.so
+*.dll
+*.exe
+*.out
 *.pyc
 __pycache__/
 dist/
 build/
+target/
 
 # Dependencies
-vendor/
+.scalaenv/
+.scala-build/
+lib_managed/
+project/boot/
+project/plugins/project/
+project/target/
+*.sbt
+target/
+.gradle/
 node_modules/
-.venv/
-venv/
 
 # Logs and temp files
 *.log
 *.tmp
 *.swp
+*.swo
 
 # Environment
 .env
@@ -23,9 +39,19 @@ venv/
 # Editors
 .vscode/
 .idea/
-*.swo
-*.swn
+*.iml
+*.iws
+*.ipr
 
-# System files
+# System
 .DS_Store
 Thumbs.db
+*.tmp
+*.temp
+
+# Coverage
+coverage/
+htmlcov/
+.coverage
+.mypy_cache/
+.pytest_cache/
