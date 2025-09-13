@@ -1,17 +1,9 @@
 # Compiled and build artifacts
-*.jsx
-react_components/Welcome_7b3f9a.jsx
-
-# Logs and temp files
-*.log
-*.tmp
-*.swp
+*.php
+dist/
 
 # Environment
-.env
 .env.local
-.env.*
 
 # Editors
 .vscode/
-.idea/
