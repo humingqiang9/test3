@@ -1,45 +1,29 @@
 # Compiled and build artifacts
-*.o
-*.obj
-*.exe
-*.dll
-*.so
-*.a
-*.out
-*.class
-*.pyc
-__pycache__/
-dist/
-build/
-target/
-.gradle/
+*.csproj.user
+*.csproj.nuget.*
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
 
 # Dependencies
-node_modules/
-venv/
-.venv/
-.mypy_cache/
-.pytest_cache/
+packages/
+*.nuget.props
+*.nuget.targets
 
 # Logs and temp files
 *.log
 *.tmp
 *.swp
-*.swo
 
 # Environment
 .env
 .env.local
 .env.*
 
-# Editors and IDEs
+# Editors
 .vscode/
 .idea/
-*.code-workspace
-
-# System files
-.DS_Store
-Thumbs.db
 
 # Original rules preserved
 *.log
