@@ -1,17 +1,24 @@
 # Compiled and build artifacts
+*.dart.js
+*.dart.js.map
+*.dart.app
+*.dart.build
 *.pyc
 __pycache__/
 dist/
 build/
 
 # Dependencies
-vendor/
 node_modules/
+.venv/
+venv/
+.dart_tool/
 
 # Logs and temp files
 *.log
 *.tmp
 *.swp
+*.swo
 
 # Environment
 .env
@@ -21,12 +28,8 @@ node_modules/
 # Editors
 .vscode/
 .idea/
-*.swo
-*.swp
+*.code-workspace
 
-# System
+# System files
 .DS_Store
 Thumbs.db
-
-# Original rules preserved
-*.log
