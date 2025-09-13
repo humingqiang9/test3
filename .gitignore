@@ -1,13 +1,24 @@
 # Compiled and build artifacts
-*.ts
-user-profile-component-kx7mnp.ts
+*.pyc
+__pycache__/
+dist/
+build/
 
 # Dependencies
+vendor/
 node_modules/
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
 
 # Environment
 .env
 .env.local
+.env.*
 
 # Editors
 .vscode/
+.idea/
+*.DS_Store
