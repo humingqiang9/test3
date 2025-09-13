@@ -1,10 +1,21 @@
-#Compiled and build artifacts
-*.pyc
-pycache/
-dist/
+# Xcode
+*.xcworkspace
+*.xcodeproj/xcuserdata
+*.xcodeproj/project.xcworkspace
+*.swiftmodule
+*.swiftdoc
+*.dSYM
 
-#Environment
-.env.local
-
-#Editors
+# Editors
 .vscode/
+.idea/
+*.swp
+*.swo
+
+# System
+.DS_Store
+Thumbs.db
+
+# Logs and temp files
+*.log
+*.tmp
