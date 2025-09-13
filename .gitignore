@@ -1,10 +1,18 @@
 # Compiled and build artifacts
-*.html
+*.pyc
+*.m~
+
+# Dependencies
+node_modules/
+venv/
+.venv/
+__pycache__/
 
 # Logs and temp files
 *.log
 *.tmp
 *.swp
+*.swo
 
 # Environment
 .env
@@ -15,5 +23,6 @@
 .vscode/
 .idea/
 
-# Original rules preserved
-*.log
+# System/Environment files
+.DS_Store
+Thumbs.db
