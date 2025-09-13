@@ -1,14 +1,11 @@
 # Compiled and build artifacts
 *.pyc
-pycache/
-*.o
-*.obj
+__pycache__/
 dist/
 build/
 
 # Dependencies
-.venv/
-venv/
+vendor/
 node_modules/
 
 # Logs and temp files
@@ -24,3 +21,11 @@ node_modules/
 # Editors
 .vscode/
 .idea/
+*.editorconfig
+
+# System
+.DS_Store
+Thumbs.db
+
+# Original rules preserved
+*.log
