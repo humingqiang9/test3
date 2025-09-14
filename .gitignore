@@ -1,8 +1,17 @@
-# Temp files
-temp_config/
+# Compiled and build artifacts
+*.pyc
+__pycache__/
+dist/
+build/
 
-# Environment files
+# Dependencies
+.venv/
+venv/
+node_modules/
+
+# Environment
+.env
 .env.local
 
-# IDE files
+# Editors
 .vscode/
