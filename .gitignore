@@ -1,11 +1,17 @@
+# Build artifacts and temporary files
+Jenkinsfile_*
+
 # Compiled and build artifacts
 *.pyc
 __pycache__/
+*.o
+*.obj
 dist/
 build/
 
 # Dependencies
-vendor/
+.venv/
+venv/
 node_modules/
 
 # Logs and temp files
@@ -21,11 +27,3 @@ node_modules/
 # Editors
 .vscode/
 .idea/
-*.editorconfig
-
-# System
-.DS_Store
-Thumbs.db
-
-# Original rules preserved
-*.log
