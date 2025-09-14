@@ -1,24 +1,36 @@
-# Compiled and build artifacts
-*.beam
-*.o
-*.obj
-dist/
-build/
-
-# Dependencies
-_*/  # Common virtual environment pattern
-node_modules/
-
-# Logs and temp files
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+venv/
+env/
+.venv/
+env/
+pip-log.txt
+pip-delete-this-directory.txt
+.tox
+.coverage
+.coverage.*
+.cache
+nosetests.xml
+coverage.xml
+*.cover
 *.log
-*.tmp
-*.swp
+.gitignore
+.DS_Store
+Thumbs.db
 
-# Environment
-.env
-.env.local
-.env.*
+# Virtual environments
+venv/
+env/
+.venv/
+ENV/
 
-# Editors
+# IDEs
 .vscode/
 .idea/
+
+# Original rules preserved
+*.log
