@@ -1,15 +1,23 @@
-# MATLAB compiled files
-*.m~
+# Compiled and build artifacts
+*.class
+*.jar
+*.war
+*.ear
+target/
 
-# Temporary and log files
+# Dependency directories
+.gradle/
+
+# Logs and temp files
 *.log
-*.tmp
-*.swp
 
 # Environment files
 .env
 .env.local
-.env.*
+*.env.*
 
-# Editor/IDE files
+# IDE/Editor files
 .vscode/
+.idea/
+*.swp
+*.swo
