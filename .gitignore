@@ -1,15 +1,32 @@
-# MATLAB temporary files
-*.m~
-
-# Environment and local config
-.env
-.env.local
-.env.*
+# Compiled and build artifacts
+*.hcl
 
 # Logs and temp files
 *.log
 *.tmp
 *.swp
 
-# Editors and IDEs
+# Environment
+.env
+.env.local
+.env.*
+
+# Editors
 .vscode/
+.idea/
+
+# Dependencies
+node_modules/
+venv/
+.venv/
+__pycache__/
+dist/
+build/
+.mypy_cache/
+.pytest_cache/
+target/
+.gradle/
+
+# System/Environment files
+.DS_Store
+Thumbs.db
