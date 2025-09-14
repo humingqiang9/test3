@@ -1,4 +1,5 @@
 # Compiled and build artifacts
+*.pb
 *.pyc
 __pycache__/
 dist/
