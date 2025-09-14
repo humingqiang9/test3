@@ -1,24 +1,51 @@
-# Compiled and build artifacts
+# Protobuf generated files
+*.pb.go
+*.pb.h
+*.pb.cc
+*.pb.cpp
+*.pb.c
+*.pb.js
+*.pb.ts
+*.pb.swift
+*.pb.rb
+*.pb.php
+*.pb.java
+*.pb.py
+
+# Common ignore patterns
 *.pyc
 __pycache__/
-dist/
-build/
-
-# Dependencies
-node_modules/
-.venv/
-venv/
-
-# Logs and temp files
+*.o
+*.obj
+*.exe
+*.dll
+*.so
+*.a
+*.out
+*.class
+*.jar
+*.war
+*.ear
 *.log
 *.tmp
 *.swp
-
-# Environment
+*.swo
+.DS_Store
+Thumbs.db
 .env
 .env.local
 .env.*
-
-# Editors
+coverage/
+htmlcov/
+.coverage
+.mypy_cache/
+.pytest_cache/
+dist/
+build/
+target/
+.gradle/
+node_modules/
+venv/
+.venv/
 .vscode/
 .idea/
