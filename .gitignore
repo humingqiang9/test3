@@ -1,31 +1,22 @@
 # Compiled and build artifacts
-*.class
-*.jar
-*.war
-*.ear
-*.so
-*.dll
-*.exe
-*.out
-*.pyc
-__pycache__/
+*.dart.js
+*.dart.js.map
+*.js
+*.js.map
+*.o
+*.obj
 dist/
 build/
-target/
 
 # Dependencies
+.pub/
+.dart_tool/
 node_modules/
-venv/
-.venv/
-.gradle/
-.mypy_cache/
-.pytest_cache/
 
 # Logs and temp files
 *.log
 *.tmp
 *.swp
-*.swo
 
 # Environment
 .env
@@ -35,11 +26,3 @@ venv/
 # Editors
 .vscode/
 .idea/
-*.iml
-
-# System files
-.DS_Store
-Thumbs.db
-
-# Original rules preserved
-*.log
