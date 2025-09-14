@@ -1,7 +1,7 @@
-# Server config files
-server_config_*.json
+# Jenkins temporary files
+Jenkinsfile_*
 
-# Environment
+# Environment files
 .env
 .env.local
 .env.*
@@ -11,10 +11,5 @@ server_config_*.json
 *.tmp
 *.swp
 
-# Editors
+# IDE files
 .vscode/
-.idea/
-
-# System files
-.DS_Store
-Thumbs.db
