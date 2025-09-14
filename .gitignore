@@ -1,24 +1,28 @@
 # Compiled and build artifacts
-*.beam
-*.o
-*.obj
+*.class
+*.pyc
+__pycache__/
 dist/
 build/
 
 # Dependencies
-_*/  # Common virtual environment pattern
 node_modules/
+venv/
+.venv/
+
+# Environment
+.env
+.env.local
+
+# Editors
+.vscode/
+.idea/
 
 # Logs and temp files
 *.log
 *.tmp
 *.swp
 
-# Environment
-.env
-.env.local
-.env.*
-
-# Editors
-.vscode/
-.idea/
+# System files
+.DS_Store
+Thumbs.db
