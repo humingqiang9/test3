@@ -1,5 +1,4 @@
 # Compiled and build artifacts
-*.cr
 *.o
 *.obj
 dist/
@@ -7,8 +6,6 @@ build/
 
 # Dependencies
 node_modules/
-.venv/
-venv/
 
 # Logs and temp files
 *.log
